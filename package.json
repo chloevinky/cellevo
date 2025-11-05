@@ -1,0 +1,16 @@
+{
+  "name": "cellevo",
+  "version": "0.1.0",
+  "description": "A graphical evolution simulation showing competing life forms and natural selection",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["evolution", "simulation", "artificial-life", "genetics", "cellular-automata"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
